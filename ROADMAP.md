@@ -1,6 +1,8 @@
 Steps:
 * [ ] Add tests
-* [ ] Add test coverage
-* [ ] Implement Show
-* [ ] Implement Read
+* [ ] Add coverage of test
+* [ ] Add Discipline
+* [ ] Implement Show typeclass
+* [ ] Implement Read typeclass
 * [ ] Implement Console REPL
+* [ ] Implement reading from file
