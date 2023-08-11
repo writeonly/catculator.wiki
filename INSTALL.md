@@ -1,9 +1,10 @@
-How to download, test and run.
 
-sbt clean coverage test
-
-sbt clean coverage test coverageReport && sbt coverageAggregate
-
+```bash
 sbt clean coverage coreJS/test
-
 sbt coverageReport coveralls
+```
+
+```bash
+sbt clean coverage coreJS/test coverageReport && sbt coverageAggregate
+sbt coveralls
+```
