@@ -3,6 +3,7 @@ Steps:
 * [ ] Add coverage of test
 * [ ] Add Discipline
 * [ ] Implement Show typeclass
+* [ ] Add Logs https://github.com/typelevel/log4cats
 * [ ] Implement Read typeclass
 * [ ] Implement Console REPL
 * [ ] Implement reading from file
