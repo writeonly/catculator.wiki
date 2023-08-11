@@ -7,3 +7,4 @@ Steps:
 * [ ] Implement Read typeclass https://github.com/typelevel/cats-parse
 * [ ] Implement Console REPL
 * [ ] Implement reading from file
+* [ ] Config https://github.com/vlovgr/ciris
