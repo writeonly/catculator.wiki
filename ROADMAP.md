@@ -5,6 +5,6 @@ Steps:
 * [ ] Implement Show typeclass
 * [ ] Add Logs https://github.com/typelevel/log4cats
 * [ ] Implement Read typeclass https://github.com/typelevel/cats-parse
-* [ ] Implement Console REPL
+* [ ] Implement Console REPL https://github.com/bkirwi/decline
 * [ ] Implement reading from file
 * [ ] Config https://github.com/vlovgr/ciris
