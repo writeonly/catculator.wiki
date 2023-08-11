@@ -1,6 +1,6 @@
 Steps:
 * [ ] Add tests
-* [ ] Add coverage of test
+* [ ] Add coverage of test https://github.com/scoverage/scalac-scoverage-plugin
 * [ ] Add Discipline
 * [ ] Implement Show typeclass
 * [ ] Add Logs https://github.com/typelevel/log4cats
