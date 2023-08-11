@@ -9,4 +9,6 @@ Steps:
   * [ ] https://github.com/j-mie6/parsley-cats
 * [ ] Implement Console REPL https://github.com/bkirwi/decline
 * [ ] Implement reading from file
-* [ ] Config https://github.com/vlovgr/ciris
+* [ ] Config 
+  * [ ] https://github.com/typelevel/fabric
+  * [ ] https://github.com/vlovgr/ciris
