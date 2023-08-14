@@ -25,7 +25,7 @@ Tools and libraries:
       * [ ] https://github.com/typelevel/keypool
       * [ ] https://github.com/typelevel/typelevel-nix
       * [ ] https://github.com/typelevel/vault
-  * Other:
+  * Friendly:
     * First:
       * [ ] https://github.com/http4s/http4s
       * [ ] https://github.com/optics-dev/Monocle
@@ -47,3 +47,12 @@ Tools and libraries:
       * [ ] https://github.com/hnaderi/edomata
       * [ ] https://github.com/hnaderi/lepus
       * [ ] https://github.com/j-mie6/parsley-cats
+  * Other
+    * [ ] ScalaStyle
+    * [ ] WartreMover
+    * [ ] ScalaFmt
+    * [ ] ScapeGoat
+    * [ ] WarTime
+    * [ ] Linter
+    * [ ] Codacy
+
