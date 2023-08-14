@@ -1,21 +1,21 @@
 Tools and libraries:
   * TypeLevel: 
     * First:
-      * [ ] https://github.com/typelevel/cats
-      * [ ] https://github.com/typelevel/cats-effect/
-      * [ ] https://github.com/typelevel/fs2
-      * [ ] https://github.com/typelevel/scalacheck
+      * [x] https://github.com/typelevel/cats
+      * [x] https://github.com/typelevel/cats-effect/
+      * [x] https://github.com/typelevel/fs2
+      * [x] https://github.com/typelevel/scalacheck
       * [ ] https://github.com/typelevel/skunk
       * [ ] https://github.com/typelevel/spire
     * Second:
-      * [ ] https://github.com/typelevel/cats-collections
+      * [x] https://github.com/typelevel/cats-collections
       * [ ] https://github.com/typelevel/cats-mtl/
-      * [ ] https://github.com/typelevel/cats-parse
+      * [x] https://github.com/typelevel/cats-parse
       * [ ] https://github.com/typelevel/cats-tagless/
       * [ ] https://github.com/typelevel/discipline
       * [ ] https://github.com/typelevel/fabric
       * [ ] https://github.com/typelevel/log4cats
-      * [ ] https://github.com/typelevel/mouse/
+      * [x] https://github.com/typelevel/mouse/
       * [ ] https://github.com/typelevel/natchez
       * [ ] https://github.com/typelevel/otel4s
     * Third:
@@ -36,12 +36,12 @@ Tools and libraries:
       * [ ] https://github.com/bkirwi/decline
       * [ ] https://github.com/atnos-org/eff
       * [ ] https://github.com/gnieh/fs2-data
-      * [ ] https://github.com/typelevel/kittens
+      * [x] https://github.com/typelevel/kittens
       * [ ] https://github.com/alexarchambault/scalacheck-shapeless
       * [ ] https://github.com/scodec/scodec
       * [ ] https://github.com/scoverage/scalac-scoverage-plugin
       * [ ] https://github.com/typelevel/simulacrum
-      * [ ] https://github.com/etorreborre/specs2
+      * [x] https://github.com/etorreborre/specs2
       * [ ] https://github.com/typelevel/squants
     * Third:
       * [ ] https://github.com/hnaderi/edomata
