@@ -48,6 +48,7 @@ Tools and libraries:
       * [ ] https://github.com/hnaderi/lepus
       * [ ] https://github.com/j-mie6/parsley-cats
   * Other
+    * [ ] [stainless](https://github.com/epfl-lara/stainless)
     * [ ] ScalaStyle
     * [ ] WartreMover
     * [ ] ScalaFmt
