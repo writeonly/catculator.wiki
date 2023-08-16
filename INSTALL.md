@@ -1,7 +1,6 @@
 
 ```bash
-sbt clean coverage coreJS/test
-sbt coverageReport coveralls
+sbt clean coverage coreJS/test && sbt coverageReport
 ```
 
 ```bash
