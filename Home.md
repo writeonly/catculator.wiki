@@ -2,7 +2,7 @@ Welcome to the catculus wiki!
 
 * [Creating a default community health file](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file)
 
-## Briliant Language
+## Fruit Language
 
 ### Numbers
 * Natural -> generated, for numbers we need defined `.` (`nil`) and `:` (`succ`), so:
