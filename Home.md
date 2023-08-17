@@ -4,6 +4,18 @@ Welcome to the catculus wiki!
 
 ## DESIGN
 
+### List
+```
+[,a ,b ,c ]
+```
+Desugared
+```
+(,a ,b ,c .)
+```
+`,` is `V` combinator
+
+### Local scope
+
 ```
 {
   ;val1 (a b)
@@ -11,10 +23,12 @@ Welcome to the catculus wiki!
   val1 val2
 }
 ```
+Desugared
 ```
 (
   &(a b) \val1
   &(a b c) \val2
   val1 val2
 )
+`&` is `T` combinator
 ```
