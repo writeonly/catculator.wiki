@@ -6,13 +6,15 @@ Welcome to the catculus wiki!
 
 ```
 {
-;val1 (a b)
-;val2 (a b c)
-val1 val2
+  ;val1 (a b)
+  ;val2 (a b c)
+  val1 val2
 }
 ```
 ```
-&(a b) \val1
-&(a b c) \val2
-val1 val2
+(
+  &(a b) \val1
+  &(a b c) \val2
+  val1 val2
+)
 ```
