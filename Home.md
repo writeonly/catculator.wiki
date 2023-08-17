@@ -4,6 +4,17 @@ Welcome to the catculus wiki!
 
 ## Briliant Language
 
+### Numbers
+* Natural -> generated, for numbers we need defined `.` (`nil`) and `:` (`succ`), so:
+  * 0 is `.`
+  * 1 is `: .` 
+  * 2 is `: (: .)` 
+* Integer -> pair sign natural, sign is bool, plus is `false`, minus is `true`, so:
+  * +0 is `, false .`
+  * -0 is `, true .`
+  * +1 is `, false (: .)`
+  * -1 is `, true (: .)`
+
 ### List
 ```
 [,a ,b ,c ]
