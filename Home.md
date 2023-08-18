@@ -4,27 +4,6 @@ Welcome to the catculus wiki!
 
 ## Fruit Language
 
-### Numbers
-* Natural -> generated, for numbers we need defined `.` (`nil`) and `:` (`succ`), so:
-  * 0 is `.`
-  * 1 is `: .` 
-  * 2 is `: (: .)` 
-* Integer -> pair sign natural, sign is bool, plus is `false`, minus is `true`, so:
-  * +0 is `, false .`
-  * -0 is `, true .`
-  * +1 is `, false (: .)`
-  * -1 is `, true (: .)`
-
-### List
-```
-[,a ,b ,c ]
-```
-Desugared
-```
-(,a ,b ,c .)
-```
-`,` is `V` combinator
-
 ### Local scope
 
 ```
@@ -43,3 +22,31 @@ Desugared
 )
 `&` is `T` combinator
 ```
+
+### Stack (or NilList)
+```
+[,a ,b ,c ]
+```
+Desugared
+```
+(,a ,b ,c .)
+```
+`,` is `V` combinator
+
+### DList
+
+### Strings
+
+### Numbers
+* Natural -> generated, for numbers we need defined `.` (`nil`) and `:` (`succ`), so:
+  * 0 is `.`
+  * 1 is `: .` 
+  * 2 is `: (: .)` 
+* Integer -> pair sign natural, sign is bool, plus is `false`, minus is `true`, so:
+  * +0 is `, false .`
+  * -0 is `, true .`
+  * +1 is `, false (: .)`
+  * -1 is `, true (: .)`
+
+### IO
+
