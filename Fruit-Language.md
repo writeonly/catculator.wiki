@@ -1,4 +1,7 @@
 
+### Assembled
+
+Compiled to Combinators
 
 ### Local scope
 
@@ -33,6 +36,14 @@ Desugared
 
 ### Strings
 
+```
+"Hello"
+```
+
+List list of chars
+
+### DString
+
 ### Numbers
 * Natural -> generated, for numbers we need defined `.` (`nil`) and `:` (`succ`), so:
   * 0 is `.`
@@ -45,4 +56,8 @@ Desugared
   * -1 is `, true (: .)`
 
 ### IO
+Input is String
+Output is String
+
+
 
