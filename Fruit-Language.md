@@ -1,14 +1,17 @@
 
-### Assembled
-
-Compiled to Combinators
-
+## Syntax
 ### Abstraction (Lambda)
 
 ```
 \param body
 ```
+### Combinators - assembler of lambda
 
+Compiled to Combinators
+
+@K
+
+## Sugar
 ### Local scope
 
 ```
