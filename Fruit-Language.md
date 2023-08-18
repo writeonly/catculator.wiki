@@ -3,6 +3,8 @@
 
 Compiled to Combinators
 
+### Abstraction (Lambda)
+
 ### Local scope
 
 ```
