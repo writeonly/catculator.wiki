@@ -5,6 +5,10 @@ Compiled to Combinators
 
 ### Abstraction (Lambda)
 
+```
+\param body
+```
+
 ### Local scope
 
 ```
