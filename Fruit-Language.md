@@ -41,7 +41,7 @@ Desugared
 `&` is `T` combinator
 ```
 
-### Stack (or NilList)
+### NilList (or Stack)
 ```
 [,a ,b ,c ]
 ```
