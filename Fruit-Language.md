@@ -1,19 +1,19 @@
 
 # Basic Syntax
-### Abstraction Lambda
+## Abstraction Lambda
 
 ```
 \param body
 ```
 
-### Application Lambda
+## Application Lambda
 
 ```
 `fun arg
 ```
 
-## Sugar Syntax
-### Multi Application
+# Sugar Syntax
+## Multi Application
 ```
 (f x y z)
 ```
@@ -22,7 +22,7 @@ Desugared
 ```f x y z 
 ```
 
-### Local scope
+## Local scope
 
 ```
 {
@@ -51,9 +51,7 @@ Desugared
 ```
 `,` is `V` combinator
 
-### DList
-
-### Strings
+## Strings
 
 ```
 "Hello"
@@ -61,9 +59,8 @@ Desugared
 
 List list of chars
 
-### DString
 
-### Numbers
+## Numbers
 * Natural -> generated, for numbers we need defined `.` (`nil`) and `:` (`succ`), so:
   * 0 is `.`
   * 1 is `: .` 
@@ -74,21 +71,21 @@ List list of chars
   * +1 is `, false (: .)`
   * -1 is `, true (: .)`
 
-## Extra Syntax
+# Extra Syntax
 
-### Comment
+## Comment
 ```
 # this is comment
 ```
 
-### Combinators - assembler of lambda
+## Combinators - assembler of lambda
 
 Compiled to Combinators
 ```
 @K
 ```
 
-## IO
+# IO
 Input is String
 Output is String
 
