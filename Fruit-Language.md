@@ -1,17 +1,41 @@
 
-## Syntax
-### Abstraction (Lambda)
+## Basic Syntax
+### Abstraction Lambda
 
 ```
 \param body
 ```
+
+### Application Lambda
+
+```
+`fun arg
+```
+
+## Extra Syntax
+
+### Comment
+```
+# this is comment
+```
+
 ### Combinators - assembler of lambda
 
 Compiled to Combinators
-
+```
 @K
+```
 
-## Sugar
+## Sugar Syntax
+### Application Bracket
+```
+(f x (g y))
+```
+Desugared
+```
+``f x `g y 
+```
+
 ### Local scope
 
 ```
