@@ -12,20 +12,6 @@
 `fun arg
 ```
 
-## Extra Syntax
-
-### Comment
-```
-# this is comment
-```
-
-### Combinators - assembler of lambda
-
-Compiled to Combinators
-```
-@K
-```
-
 ## Sugar Syntax
 ### Multi Application
 ```
@@ -88,7 +74,21 @@ List list of chars
   * +1 is `, false (: .)`
   * -1 is `, true (: .)`
 
-### IO
+## Extra Syntax
+
+### Comment
+```
+# this is comment
+```
+
+### Combinators - assembler of lambda
+
+Compiled to Combinators
+```
+@K
+```
+
+## IO
 Input is String
 Output is String
 
