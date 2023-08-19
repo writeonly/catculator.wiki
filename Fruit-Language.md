@@ -27,13 +27,13 @@ Compiled to Combinators
 ```
 
 ## Sugar Syntax
-### Application Bracket
+### Multi Application
 ```
-(f x (g y))
+(f x y z)
 ```
 Desugared
 ```
-``f x `g y 
+```f x y z 
 ```
 
 ### Local scope
