@@ -2,7 +2,7 @@
 
 # Basic Syntax
 
-Basic Syntax use only two special chars `\\` and `\``
+Basic Syntax use only two special chars `\\` and ` \` `
 
 ## Abstraction Lambda
 
