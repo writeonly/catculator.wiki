@@ -26,19 +26,19 @@ Desugared
 
 ```
 {
-  ;val1 (a b)
-  ;val2 (a b c)
+  ;(a b) \val1
+  ;(a b c) \val2
   val1 val2
 }
 ```
 Desugared
 ```
 (
-  &(a b) \val1
-  &(a b c) \val2
+  ;(a b) \val1
+  ;(a b c) \val2
   val1 val2
 )
-`&` is `T` combinator
+`;` is `T` combinator
 ```
 
 ### NilList (or Stack)
@@ -89,5 +89,11 @@ Compiled to Combinators
 Input is String
 Output is String
 
+# Libraries
 
+```
+;(a b) \val1
+;(a b c) \val2
+_
+```
 
