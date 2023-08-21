@@ -45,8 +45,8 @@ Desugared
   ;(a b c) \val2
   val1 val2
 )
-`;` is `T` combinator
 ```
+`;` is `T` combinator
 
 ### NilList (or Stack)
 ```
@@ -79,6 +79,7 @@ List list of chars
   * -1 is `, true (: .)`
 
 # Extra Syntax
+Extra Syntax uses two chars `#` and `@`.
 
 ## Comment
 ```
