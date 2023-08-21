@@ -2,7 +2,7 @@
 
 # Basic Syntax
 
-Basic Syntax use only two special chars `\\` and ` \` `
+Basic Syntax uses only two special chars `\\` and `` ` ``
 
 ## Abstraction Lambda
 
@@ -17,6 +17,9 @@ Basic Syntax use only two special chars `\\` and ` \` `
 ```
 
 # Sugar Syntax
+Sugar Syntax uses `(){}[]"'+=`.
+`;`, `,`, `.` and `:` are not syntax but functions.
+
 ## Multi Application
 ```
 (f x y z)
