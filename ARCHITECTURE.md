@@ -6,7 +6,7 @@ Tools and libraries:
       * [x] https://github.com/typelevel/fs2
       * [x] https://github.com/typelevel/scalacheck
       * [ ] https://github.com/typelevel/skunk
-      * [ ] https://github.com/typelevel/spire
+      * [x] https://github.com/typelevel/spire
     * Second:
       * [x] https://github.com/typelevel/cats-collections
       * [ ] https://github.com/typelevel/cats-mtl/
