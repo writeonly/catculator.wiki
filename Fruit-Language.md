@@ -49,6 +49,7 @@ Desugared
 `;` is `T` combinator
 
 ### NilList (or Stack)
+List with nil in end. But maybe better name is `Stack`
 ```
 [,a ,b ,c ]
 ```
@@ -56,7 +57,8 @@ Desugared
 ```
 (,a ,b ,c .)
 ```
-`,` is `V` combinator
+`,` is `V` combinator via `pair`/`cons`.
+`.` is `nil`.
 
 ## Strings
 
@@ -64,8 +66,14 @@ Desugared
 "Hello"
 ```
 
-List list of chars
+Nil list of chars.
 
+## Char
+```
+'a
+```
+
+It is only literal. In code it is the same like Natural.
 
 ## Numbers
 * Natural -> generated, for numbers we need defined `.` (`nil`) and `:` (`succ`), so:
