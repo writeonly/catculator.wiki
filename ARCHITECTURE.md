@@ -60,4 +60,8 @@ Tools and libraries:
     * [ ] Linter
     * [ ] Codacy
     * [ ] [stainless](https://github.com/epfl-lara/stainless)
+  * Other ideas
+    * [ ] Golden Testing?
+    * [ ] Mutation Testing?
+
 
