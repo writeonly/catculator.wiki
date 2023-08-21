@@ -3,10 +3,10 @@ Tools and libraries:
     * First:
       * [x] https://github.com/typelevel/cats
       * [x] https://github.com/typelevel/cats-effect/
-      * [x] https://github.com/typelevel/fs2
+      * [x] https://github.com/typelevel/fs2 - IO in LazyK should be Stream
       * [x] https://github.com/typelevel/scalacheck
-      * [ ] https://github.com/typelevel/skunk
-      * [x] https://github.com/typelevel/spire
+      * [ ] https://github.com/typelevel/skunk - For PostgreSQL
+      * [x] https://github.com/typelevel/spire - Only for Natural?
     * Second:
       * [x] https://github.com/typelevel/cats-collections
       * [ ] https://github.com/typelevel/cats-mtl/
@@ -16,7 +16,7 @@ Tools and libraries:
       * [ ] https://github.com/typelevel/fabric
       * [ ] https://github.com/typelevel/log4cats
       * [x] https://github.com/typelevel/mouse/
-      * [ ] https://github.com/typelevel/natchez
+      * [ ] https://github.com/typelevel/natchez - Use Kleisli Instance or Cats-MTL Local Instance https://typelevel.org/natchez/reference/trace.html
       * [ ] https://github.com/typelevel/otel4s
     * Third:
       * [ ] https://github.com/typelevel/case-insensitive
@@ -28,7 +28,7 @@ Tools and libraries:
   * Friendly:
     * First:
       * [ ] https://github.com/http4s/http4s
-      * [ ] https://github.com/optics-dev/Monocle
+      * [ ] https://github.com/optics-dev/Monocle - Lens for Scala
       * [ ] https://github.com/fthomas/refined
       * [ ] https://github.com/milessabin/shapeless
     * Second:
