@@ -59,9 +59,9 @@ Tools and libraries:
     * [ ] WarTime
     * [ ] Linter
     * [ ] Codacy
+    * [ ] [stryker4s](https://stryker-mutator.io/docs/stryker4s/getting-started/)
     * [ ] [stainless](https://github.com/epfl-lara/stainless)
   * Other ideas
     * [ ] Golden Testing?
-    * [ ] Mutation Testing?
 
 
