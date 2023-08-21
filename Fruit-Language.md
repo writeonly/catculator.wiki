@@ -52,11 +52,11 @@ Desugared
 List with nil in end. But maybe better name is `Stack`.
 Lists are lazy because in Pure Functional Fruit everything is lazy.
 ```
-[,a ,b ,c ]
+[, a , b , c ]
 ```
 Desugared
 ```
-(,a ,b ,c .)
+(, a , b , c .)
 ```
 1. `,` is `V` combinator via `pair`/`cons`.
 2. `.` is `nil`.
@@ -72,7 +72,6 @@ Desucared:
 ```
 [, 'H , 'e , 'l , 'l , 'o]
 ```
-
 
 ## Char
 It is only literal. In code it is the same like Natural.
