@@ -1,4 +1,5 @@
 ## Steps
+* [ ] Use git tags
 * [ ] Add Discipline
 * [ ] Implement Show typeclass
 * [ ] Add Logs https://github.com/typelevel/log4cats
