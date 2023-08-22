@@ -10,6 +10,7 @@
 * [ ] Add interpreter for LazyK
 * [ ] Implement Console REPL https://github.com/bkirwi/decline
 * [ ] Implement reading from file
+  * [ ] Create library
 * [ ] Implement web version
 * [ ] Config 
   * [ ] https://github.com/typelevel/fabric
