@@ -49,7 +49,7 @@ Tools and libraries:
       * [ ] https://github.com/j-mie6/parsley-cats
   * Other
     * First:
-      * [ ] https://github.com/scalatest/scalatest - because scalatest has the best [Table-driven property checks](https://www.scalatest.org/user_guide/table_driven_property_checks), use WordSpec (for property tests) and FlatSpec (for simple tests)
+      * [x] https://github.com/scalatest/scalatest - because scalatest has the best [Table-driven property checks](https://www.scalatest.org/user_guide/table_driven_property_checks), use WordSpec (for property tests) and FlatSpec (for simple tests)
       * [ ] https://github.com/typelevel/cats-effect-testing
       * [ ] https://github.com/circe/circe
   * Tool
