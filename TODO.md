@@ -9,7 +9,11 @@
   * [ ] Zot
 
 # Encodings
-  * [ ] https://en.wikipedia.org/wiki/Church_encoding
+  * [ ] https://en.wikipedia.org/wiki/Church_encoding, List encoding
+    * [ ] Two pairs as a list node
+    * [ ] One pair as a list node
+    * [ ] Represent the list using right fold
+    * [ ] Represent the list using Scott encoding
   * [ ] https://en.wikipedia.org/wiki/Mogensen%E2%80%93Scott_encoding
   * [ ] https://en.wikipedia.org/wiki/System_F
   * [ ] https://en.wikipedia.org/wiki/System_U
