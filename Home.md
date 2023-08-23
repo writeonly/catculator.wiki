@@ -1,5 +1,4 @@
 Welcome to the catculus wiki!
-
 * [ARCHITECTURE](https://github.com/writeonly/catculus/wiki/ARCHITECTURE) - List of libraries
 * [ROADMAP](https://github.com/writeonly/catculus/wiki/ROADMAP) - List of planed steps
 * [TODO](https://github.com/writeonly/catculus/wiki/TODO) - List of planed features
