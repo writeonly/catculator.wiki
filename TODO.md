@@ -1,6 +1,6 @@
 **Planned features**:
 
-* Calculators
+# Calculators
   * [ ] Lambda Calculus
   * [ ] Combinators Calculus
 
