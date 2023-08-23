@@ -1,4 +1,9 @@
 **Planned features**:
+# Styles
+  * [ ] Haskell where style
+  * [ ] Haskell let style
+  * [ ] Lazier style
+  * [ ] Fruit style
 
 # Calculators
   * [ ] Lambda Calculus
