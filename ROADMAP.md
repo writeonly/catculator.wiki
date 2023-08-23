@@ -1,4 +1,5 @@
 ## Steps
+* [ ] Add web, find Web framework
 * [ ] Use git tags
 * [ ] Add Discipline
 * [ ] Implement Show typeclass
