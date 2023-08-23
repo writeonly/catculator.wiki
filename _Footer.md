@@ -1,5 +1,6 @@
   [HOME](https://github.com/writeonly/catculus/wiki)
 | [ARCHITECTURE](https://github.com/writeonly/catculus/wiki/ARCHITECTURE) 
-| [ROADMAP](https://github.com/writeonly/catculus/wiki/ROADMAP) 
+| [ROADMAP](https://github.com/writeonly/catculus/wiki/ROADMAP)
+| [TODO](https://github.com/writeonly/catculus/wiki/TODO)
 | [THANKS](https://github.com/writeonly/catculus/wiki/THANKS)
 | [INSTALL](https://github.com/writeonly/catculus/wiki/INSTALL)
