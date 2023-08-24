@@ -1,6 +1,6 @@
 **Planned features**:
 # Styles
-  * [ ] Haskell where style
+  * [ ] Haskell where style (UnTyped Haskell)
   * [ ] Haskell let style
   * [ ] Lazier style
   * [ ] Fruit style
