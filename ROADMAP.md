@@ -4,6 +4,8 @@
   * [ ] https://github.com/armanbilge/calico (81)
   * [ ] https://github.com/buntec/ff4s (27)
   * [ ] https://github.com/armanbilge/fs2-dom (28)
+* [ ] Add Cli interface 
+  * [ ] https://github.com/bkirwi/decline
 * [ ] Use git tags
 * [ ] Add Discipline
 * [ ] Implement Show typeclass
