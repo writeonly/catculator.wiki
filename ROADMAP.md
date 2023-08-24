@@ -6,6 +6,7 @@
   * [ ] https://github.com/armanbilge/fs2-dom (28)
 * [ ] Add Cli interface 
   * [ ] https://github.com/bkirwi/decline
+* [ ] Use https://github.com/j-mie6/parsley
 * [ ] Use git tags
 * [ ] Add Discipline
 * [ ] Implement Show typeclass
