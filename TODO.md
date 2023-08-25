@@ -24,4 +24,10 @@
   * [ ] https://en.wikipedia.org/wiki/System_U
   * [ ] https://en.wikipedia.org/wiki/Lambda-mu_calculus
 
+# Languages
+* Haskell
+* Scheme
+* TCL
+* C
+
 
