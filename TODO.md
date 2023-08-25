@@ -1,4 +1,13 @@
 **Planned features**:
+
+# Languages
+* [ ] Lambda Calculus
+* [ ] Untyped Haskell or PrimaryScript
+* [ ] MacroSchemer
+* [ ] C-like TransComp
+* [ ] TCL for PreProcess Assembler
+* [ ] Esoteric Automaton
+
 # Styles
   * [ ] Haskell where style (UnTyped Haskell)
   * [ ] Haskell let style
@@ -24,10 +33,5 @@
   * [ ] https://en.wikipedia.org/wiki/System_U
   * [ ] https://en.wikipedia.org/wiki/Lambda-mu_calculus
 
-# Languages
-* [ ] Untyped Haskell or PrimaryScript
-* [ ] MacroSchemer
-* [ ] TCL for PreProcess Assembler
-* [ ] C-like TransComp
 
 
