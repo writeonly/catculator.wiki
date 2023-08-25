@@ -25,9 +25,9 @@
   * [ ] https://en.wikipedia.org/wiki/Lambda-mu_calculus
 
 # Languages
-* Haskell
-* Scheme
-* TCL
-* C
+* Untyped Haskell
+* Scheme with Macros
+* TCL PreProcessor
+* C like
 
 
