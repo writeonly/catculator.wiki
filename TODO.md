@@ -2,10 +2,10 @@
 
 # Languages and Modules
 * [ ] Lambda Calculus Calculator
-* [ ] Untyped Haskell or PrimaryScripter
-* [ ] MacroSchemer
-* [ ] C-like TransCompiler
-* [ ] TCL for PreProcessor and Portable Assembler
+* [ ] (Self Hosted) Untyped Haskell or PrimaryScripter
+* [ ] Hygienic MacroSchemer
+* [ ] Holy C-like TransCompiler
+* [ ] TCL for PreProcessor and High Portable Assembler
 * [ ] Minimal Automaton
 
 # Styles
