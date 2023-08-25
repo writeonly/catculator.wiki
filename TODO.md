@@ -25,9 +25,9 @@
   * [ ] https://en.wikipedia.org/wiki/Lambda-mu_calculus
 
 # Languages
-* Untyped Haskell
-* Scheme with Macros
-* TCL PreProcessor
-* C like
+* [ ] Untyped Haskell or PrimaryScript
+* [ ] MacroSchemer
+* [ ] TCL for PreProcess Assembler
+* [ ] C-like TransComp
 
 
