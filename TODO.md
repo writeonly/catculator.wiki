@@ -1,12 +1,12 @@
 **Planned features**:
 
-# Languages
-* [ ] Lambda Calculus
-* [ ] Untyped Haskell or PrimaryScript
+# Languages and Modules
+* [ ] Lambda Calculus Calculator
+* [ ] Untyped Haskell or PrimaryScripter
 * [ ] MacroSchemer
-* [ ] C-like TransComp
-* [ ] TCL for PreProcess Assembler
-* [ ] Esoteric Automaton
+* [ ] C-like TransCompiler
+* [ ] TCL for PreProcessor and Portable Assembler
+* [ ] Minimal Automaton
 
 # Styles
   * [ ] Haskell where style (UnTyped Haskell)
