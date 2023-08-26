@@ -3,7 +3,7 @@
   * [ ] TypeLevel
     * [ ] https://github.com/outwatch/outwatch (451)
     * [ ] https://github.com/armanbilge/calico (81)
-    * [ ] https://github.com/buntec/ff4s (27)
+    * [ ] https://github.com/buntec/ff4s (27) has todomvc
     * [ ] https://github.com/armanbilge/fs2-dom (28)
   * [ ] https://github.com/UdashFramework/udash-core - beautiful  Web Applications
   * [ ] https://github.com/PurpleKingdomGames/tyrian Elm-like
