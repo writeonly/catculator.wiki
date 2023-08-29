@@ -10,18 +10,7 @@
 
 # Lambda Calculus Calculator
 
-## Calculators
-* [ ] Combinator Calculators
-  * [ ] [LazyK](https://tromp.github.io/cl/lazy-k.html)
-  * [ ] [Crazy L](https://crypto.stanford.edu/~blynn/lambda/crazyl.html)
-  * [ ] [Ultimate Lambda](https://crypto.stanford.edu/~blynn/compiler/lambda.html)
-* [ ] Binary Calculators
-  * [ ] Zot
-  * [ ] [Binary Lambda Calculus](https://tromp.github.io/cl/Binary_lambda_calculus.html)
-    * [ ] [John's Lambda Calculus and Combinatory Logic Playground](https://tromp.github.io/cl/cl.html) 
-  * [ ] [Universal Lambda](http://www.golfscript.com/lam/)
-
-## Styles
+## Lambda Calculus Styles
 * [ ] Haskell where style (UnTyped Haskell)
 * [ ] Haskell let style
 * [ ] Lazier style
@@ -34,10 +23,17 @@ Some of these are for Untyped Haskell
   * [ ] One pair as a list node
   * [ ] Represent the list using right fold (System F)
   * [ ] Represent the list using Scott encoding
-* [ ] https://en.wikipedia.org/wiki/Mogensen%E2%80%93Scott_encoding
-* [ ] https://en.wikipedia.org/wiki/System_F
-* [ ] https://en.wikipedia.org/wiki/System_U
-* [ ] https://en.wikipedia.org/wiki/Lambda-mu_calculus
+
+## Calculators
+* [ ] Combinator Calculators
+  * [ ] [LazyK](https://tromp.github.io/cl/lazy-k.html)
+  * [ ] [Crazy L](https://crypto.stanford.edu/~blynn/lambda/crazyl.html)
+  * [ ] [Ultimate Lambda](https://crypto.stanford.edu/~blynn/compiler/lambda.html)
+* [ ] Binary Calculators
+  * [ ] Zot
+  * [ ] [Binary Lambda Calculus](https://tromp.github.io/cl/Binary_lambda_calculus.html)
+    * [ ] [John's Lambda Calculus and Combinatory Logic Playground](https://tromp.github.io/cl/cl.html) 
+  * [ ] [Universal Lambda](http://www.golfscript.com/lam/)
 
 # Untyped Haskell
 * [ ] The Scott encoding
