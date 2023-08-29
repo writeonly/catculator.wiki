@@ -17,7 +17,7 @@
 * [ ] Binary Calculators
   * [ ] Zot
   * [ ] [Binary Lambda Calculus](https://tromp.github.io/cl/Binary_lambda_calculus.html)
-    * [ ] [Binary Lambda Calculus](John's Lambda Calculus and Combinatory Logic Playground) 
+    * [ ] [John's Lambda Calculus and Combinatory Logic Playground](https://tromp.github.io/cl/cl.html) 
   * [ ] [Universal Lambda](http://www.golfscript.com/lam/)
 
 ## Styles
