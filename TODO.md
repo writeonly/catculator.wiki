@@ -12,8 +12,9 @@
 
 ## Calculators
 * [ ] Combinator Calculators
-  * [ ] [Ultimate Lambda](https://crypto.stanford.edu/~blynn/compiler/lambda.html)
   * [ ] [LazyK](https://tromp.github.io/cl/lazy-k.html)
+  * [ ] [Crazy L](https://crypto.stanford.edu/~blynn/lambda/crazyl.html)
+  * [ ] [Ultimate Lambda](https://crypto.stanford.edu/~blynn/compiler/lambda.html)
 * [ ] Binary Calculators
   * [ ] Zot
   * [ ] [Binary Lambda Calculus](https://tromp.github.io/cl/Binary_lambda_calculus.html)
