@@ -10,11 +10,15 @@
 
 # Lambda Calculus Calculator
 
-## Interpreters
-* [ ] Lambda Calculus Interpreter
-* [ ] LazyK
-* [ ] Zot
-* [ ] [Ultimate Lambda](https://crypto.stanford.edu/~blynn/compiler/lambda.html)
+## Calculators
+* [ ] Combinator Calculators
+  * [ ] [Ultimate Lambda](https://crypto.stanford.edu/~blynn/compiler/lambda.html)
+  * [ ] [LazyK](https://tromp.github.io/cl/lazy-k.html)
+* [ ] Binary Calculators
+  * [ ] Zot
+  * [ ] [Binary Lambda Calculus](https://tromp.github.io/cl/Binary_lambda_calculus.html)
+    * [ ] [Binary Lambda Calculus](John's Lambda Calculus and Combinatory Logic Playground) 
+  * [ ] [Universal Lambda](http://www.golfscript.com/lam/)
 
 ## Styles
 * [ ] Haskell where style (UnTyped Haskell)
