@@ -1,5 +1,9 @@
 **Planned features**:
 
+# Apps
+* [ ] WebApp
+* [ ] CliApp
+
 # Languages and Modules
 * [ ] Lambda Calculus Calculator
 * [ ] (Self Hosted) Untyped Haskell or PrimaryScripter
@@ -36,10 +40,10 @@ Some of these are for Untyped Haskell
   * [ ] [Universal Lambda](http://www.golfscript.com/lam/)
 
 * Calculator Implementations
-* [ ] [Free Monad](https://typelevel.org/cats/datatypes/freemonad.html)
 * [ ] [Tagless](https://github.com/typelevel/cats-tagless/)
+* [ ] [Free Monad](https://typelevel.org/cats/datatypes/freemonad.html) - it is better then Tagless ?
 * [ ] [Continuation Monad](https://typelevel.org/cats/datatypes/contt.html) - it is possible? All step as ContT
-* [ ] GADTs
+* [ ] GADTs - it is better then ADT?
 
 # Untyped Haskell
 * [ ] The Scott encoding
