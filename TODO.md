@@ -19,7 +19,8 @@
 ## Lambda Calculus Styles
 * [ ] Haskell where style (UnTyped Haskell)
 * [ ] Haskell let style
-* [ ] Lazier style
+* [ ] [LambdaCraft](https://github.com/woodrush/lambdacraft) Style
+* [ ] [Lazier](https://github.com/msullivan/LazyK) style
 * [ ] Fruit style
 
 ## Encodings
