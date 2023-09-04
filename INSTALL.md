@@ -9,7 +9,7 @@ sbt coverageAggregate
 
 ## All
 ```bash
-sbt clean compile test:compile core/test &&
+sbt clean compile test:compile &&
 sbt coverage coreJS/test coreJVM/test coverageReport &&
 sbt coverageAggregate
 ```
