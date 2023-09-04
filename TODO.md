@@ -43,8 +43,8 @@ Some of these are for Untyped Haskell
 
 ## More interactive calculators
 First calculators are pure but not interactive
-* [ ] [MTL](https://github.com/typelevel/cats-mtl/)
 * [ ] [Tagless Final](https://github.com/typelevel/cats-tagless/)
+* [ ] [MTL](https://github.com/typelevel/cats-mtl/)
 * [ ] [Free Monad](https://typelevel.org/cats/datatypes/freemonad.html) - it is better then Tagless ?
 * [ ] [Continuation Monad](https://typelevel.org/cats/datatypes/contt.html) - Every step of compiler as ContT
 * [ ] GADTs - it is better then ADT?
