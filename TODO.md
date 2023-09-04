@@ -5,12 +5,14 @@
 * [ ] CliApp
 
 # Languages and Modules
-* [ ] Lambda Calculus Calculator
-* [ ] (Self Hosted) Untyped Haskell or PrimaryScripter
-* [ ] Hygienic MacroSchemer
-* [ ] Holy C-like TransCompiler
-* [ ] TCL for PreProcessor and High Portable Assembler
-* [ ] Minimal Automaton
+* [ ] Functional
+  * [ ] Lambda Calculus Calculator
+  * [ ] (Self Hosted) Untyped Haskell or PrimaryScripter
+  * [ ] Hygienic MacroSchemer
+* [ ] Imperative
+  * [ ] Holy C-like TransCompiler
+  * [ ] TCL for PreProcessor and High Portable Assembler
+  * [ ] Minimal Automaton
 
 # Lambda Calculus Calculator
 
@@ -39,7 +41,7 @@ Some of these are for Untyped Haskell
     * [ ] [John's Lambda Calculus and Combinatory Logic Playground](https://tromp.github.io/cl/cl.html) 
   * [ ] [Universal Lambda](http://www.golfscript.com/lam/)
 
-* Calculator Implementations
+## Calculator Implementations
 * [ ] [Tagless](https://github.com/typelevel/cats-tagless/)
 * [ ] [Free Monad](https://typelevel.org/cats/datatypes/freemonad.html) - it is better then Tagless ?
 * [ ] [Continuation Monad](https://typelevel.org/cats/datatypes/contt.html) - it is possible? All step as ContT
@@ -52,4 +54,3 @@ Some of these are for Untyped Haskell
 * [ ] https://en.wikipedia.org/wiki/System_F
 * [ ] https://en.wikipedia.org/wiki/System_U
 * [ ] https://en.wikipedia.org/wiki/Lambda-mu_calculus
-
