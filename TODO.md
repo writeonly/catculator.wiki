@@ -42,7 +42,7 @@ Some of these are for Untyped Haskell
   * [ ] [Universal Lambda](http://www.golfscript.com/lam/)
 
 ## More interactive calculators
-First calculators are pure but not interactive
+First calculators are pure but not interactive. Use only simply lazy stream to Input and Output. We can change it with:
 * [ ] [Tagless Final](https://github.com/typelevel/cats-tagless/)
 * [ ] [MTL](https://github.com/typelevel/cats-mtl/)
 * [ ] [Free Monad](https://typelevel.org/cats/datatypes/freemonad.html) - it is better then Tagless ?
