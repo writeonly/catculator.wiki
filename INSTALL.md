@@ -1,5 +1,7 @@
 
-# Build application
+# Compile, test and generate coverage report:
 ```bash
-sbt clean coverage coreJS/test && sbt coverageReport
+sbt clean compile test:compile core/test &&
+sbt coverage coreJS/test coreJVM/test coverageReport &&
+sbt coverageAggregate
 ```
