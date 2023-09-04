@@ -36,9 +36,10 @@ Some of these are for Untyped Haskell
   * [ ] [Universal Lambda](http://www.golfscript.com/lam/)
 
 * Calculator Implementations
-* [ ] Free Monad
-* [ ] Tagless
-* [ ] Continuation Monad
+* [ ] [Free Monad](https://typelevel.org/cats/datatypes/freemonad.html)
+* [ ] [Tagless](https://github.com/typelevel/cats-tagless/)
+* [ ] [Continuation Monad](https://typelevel.org/cats/datatypes/contt.html) - it is possible? All step as ContT
+* [ ] GADTs
 
 # Untyped Haskell
 * [ ] The Scott encoding
