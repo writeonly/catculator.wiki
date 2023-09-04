@@ -42,6 +42,7 @@ Some of these are for Untyped Haskell
   * [ ] [Universal Lambda](http://www.golfscript.com/lam/)
 
 ## More interactive implementation
+First implementation is pure but not interactive
 * [ ] [Tagless Final](https://github.com/typelevel/cats-tagless/)
 * [ ] [Free Monad](https://typelevel.org/cats/datatypes/freemonad.html) - it is better then Tagless ?
 * [ ] [Continuation Monad](https://typelevel.org/cats/datatypes/contt.html) - it is possible? All step as ContT
