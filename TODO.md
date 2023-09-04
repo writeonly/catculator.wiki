@@ -1,8 +1,8 @@
 **Planned features**:
 
 # Apps
-* [ ] WebApp
-* [ ] CliApp
+* [ ] WebApp - only for JS
+* [ ] CliApp - for all targets
 
 # Languages and Modules
 * [ ] Functional
