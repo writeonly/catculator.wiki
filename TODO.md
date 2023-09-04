@@ -35,6 +35,11 @@ Some of these are for Untyped Haskell
     * [ ] [John's Lambda Calculus and Combinatory Logic Playground](https://tromp.github.io/cl/cl.html) 
   * [ ] [Universal Lambda](http://www.golfscript.com/lam/)
 
+* Calculator Implementations
+* [ ] Free Monad
+* [ ] Tagless
+* [ ] Continuation Monad
+
 # Untyped Haskell
 * [ ] The Scott encoding
   * [ ] https://en.wikipedia.org/wiki/Mogensen%E2%80%93Scott_encoding
