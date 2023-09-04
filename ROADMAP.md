@@ -1,5 +1,7 @@
 ## Steps
+* [ ] Remove `lazy` from `sbt`
 * [ ] Add web, find Web framework
+  * [ ] Don't use frameworks! use only ScalaJS and maybe JQuery, and maybe Udash
   * [ ] TypeLevel
     * [ ] https://github.com/buntec/ff4s (27) has todomvc
     * [ ] https://github.com/armanbilge/calico (81) has todomvc
