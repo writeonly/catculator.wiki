@@ -41,7 +41,7 @@ Some of these are for Untyped Haskell
     * [ ] [John's Lambda Calculus and Combinatory Logic Playground](https://tromp.github.io/cl/cl.html) 
   * [ ] [Universal Lambda](http://www.golfscript.com/lam/)
 
-## Calculator Implementations
+## More interactive implementation
 * [ ] [Tagless](https://github.com/typelevel/cats-tagless/)
 * [ ] [Free Monad](https://typelevel.org/cats/datatypes/freemonad.html) - it is better then Tagless ?
 * [ ] [Continuation Monad](https://typelevel.org/cats/datatypes/contt.html) - it is possible? All step as ContT
