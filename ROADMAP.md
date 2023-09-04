@@ -1,5 +1,4 @@
 ## Steps
-* [ ] Remove `lazy` from `sbt`
 * [ ] Add web, find Web framework
   * [ ] Don't use frameworks! use only ScalaJS and maybe JQuery, and maybe Udash
   * [ ] TypeLevel
