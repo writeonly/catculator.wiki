@@ -48,6 +48,8 @@ Some of these are for Untyped Haskell
   * [ ] [Free Monad](https://typelevel.org/cats/datatypes/freemonad.html) - it is better then Tagless ?
 * [ ] Other Improvements
   * [ ] [Continuation Monad](https://typelevel.org/cats/datatypes/contt.html) - Every step of compiler as ContT
+  * [ ] [Arrow](https://typelevel.org/cats/typeclasses/arrow.html)
+  * [ ] [Kleisli vel ReaderT](https://typelevel.org/cats/datatypes/kleisli.html)
   * [ ] GADTs - it is better then ADT?
 
 # Untyped Haskell
