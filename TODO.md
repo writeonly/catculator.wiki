@@ -41,13 +41,14 @@ Some of these are for Untyped Haskell
     * [ ] [John's Lambda Calculus and Combinatory Logic Playground](https://tromp.github.io/cl/cl.html) 
   * [ ] [Universal Lambda](http://www.golfscript.com/lam/)
 
-## More interactive calculators
-First calculators are pure but not interactive. Use only simply lazy stream to Input and Output. We can change it with:
-* [ ] [Tagless Final](https://github.com/typelevel/cats-tagless/)
-* [ ] [MTL](https://github.com/typelevel/cats-mtl/)
-* [ ] [Free Monad](https://typelevel.org/cats/datatypes/freemonad.html) - it is better then Tagless ?
-* [ ] [Continuation Monad](https://typelevel.org/cats/datatypes/contt.html) - Every step of compiler as ContT
-* [ ] GADTs - it is better then ADT?
+## Improvements of calculators
+* [ ] Interactive Calculator. First calculators are pure but not interactive. Use only simply lazy stream to Input and Output. We can change it with:
+  * [ ] [Tagless Final](https://github.com/typelevel/cats-tagless/)
+  * [ ] [MTL](https://github.com/typelevel/cats-mtl/)
+  * [ ] [Free Monad](https://typelevel.org/cats/datatypes/freemonad.html) - it is better then Tagless ?
+* [ ] Other Improvements
+  * [ ] [Continuation Monad](https://typelevel.org/cats/datatypes/contt.html) - Every step of compiler as ContT
+  * [ ] GADTs - it is better then ADT?
 
 # Untyped Haskell
 * [ ] The Scott encoding
