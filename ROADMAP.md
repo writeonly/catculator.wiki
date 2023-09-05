@@ -1,4 +1,4 @@
-# Steps
+## Steps
 * [ ] Add web, find Web framework
   * [ ] Don't use frameworks! use only ScalaJS and maybe JQuery, and maybe Udash
   * [ ] TypeLevel
@@ -31,5 +31,5 @@
 * [ ] Convert Lambda to Zot
 * [ ] Add interpreter for Zot
 
-# More
+## More
 [Project](https://github.com/writeonly/catculator/projects?query=is%3Aopen)
