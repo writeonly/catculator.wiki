@@ -1,13 +1,13 @@
-# Compile, test and generate coverage report:
+## Compile, test and generate coverage report:
 
-## Only JS
+### Only JS
 ```bash
 sbt clean compile test:compile &&
 sbt coverage coreJS/test coverageReport &&
 sbt coverageAggregate
 ```
 
-## All
+### All
 ```bash
 sbt clean compile test:compile &&
 sbt coverage coreJS/test coreJVM/test coverageReport &&
