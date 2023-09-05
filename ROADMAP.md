@@ -30,3 +30,5 @@
   * [ ] https://github.com/vlovgr/ciris
 * [ ] Convert Lambda to Zot
 * [ ] Add interpreter for Zot
+
+[Project](https://github.com/writeonly/catculator/projects?query=is%3Aopen)
