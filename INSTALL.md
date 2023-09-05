@@ -4,7 +4,7 @@
 ```bash
 sbt scalafixAll &&
 sbt scalafmtAll &&
-sbt clean compile Test/compile
+sbt clean compile Test/compile &&
 sbt test
 ```
 
