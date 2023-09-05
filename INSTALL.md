@@ -15,16 +15,16 @@ sbt coverage coreJVM/test coverageReport &&
 sbt coverageReport
 ```
 
-### Compile and test Native (with e2e tests)
-```bash
-sbt clean compile Test/compile &&
-sbt coreNative/test
-```
-
 ### Compile and test JS (with web application)
 ```bash
 sbt clean compile Test/compile &&
 sbt coreJS/test
+```
+
+### Compile and test Native (with e2e tests)
+```bash
+sbt clean compile Test/compile &&
+sbt coreNative/test
 ```
 
 
