@@ -32,6 +32,7 @@ Some of these are for Untyped Haskell
   * [ ] Represent the list using Scott encoding
 
 ## Calculators
+* [ ] Lambda Calculator [BadLam](https://github.com/jarekratajski/badlam)
 * [ ] Combinator Calculators
   * [ ] [LazyK](https://tromp.github.io/cl/lazy-k.html)
   * [ ] [Crazy L](https://crypto.stanford.edu/~blynn/lambda/crazyl.html)
