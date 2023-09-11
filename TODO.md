@@ -58,6 +58,9 @@ Some of these are for Untyped Haskell
 * [ ] The Scott encoding
   * [ ] https://en.wikipedia.org/wiki/Mogensen%E2%80%93Scott_encoding
   * [ ] https://crypto.stanford.edu/~blynn/compiler/scott.html
+* [ ] The Parigot encoding
+  * [ ] https://gist.github.com/kamil-adam/0a8fa211cd73b5d949c2178991951a01
+  * [ ] https://homepage.divms.uiowa.edu/~astump/talks/colloq-10-24-2014.pdf
 * [ ] https://en.wikipedia.org/wiki/System_F
 * [ ] https://en.wikipedia.org/wiki/System_U
 * [ ] https://en.wikipedia.org/wiki/Lambda-mu_calculus
