@@ -1,13 +1,13 @@
 ## Steps
+* [ ] Use Jekyll
 * [ ] Add web, find Web framework
-  * [ ] Don't use frameworks! use only ScalaJS and maybe JQuery, and maybe Udash
+  * [x] Don't use frameworks! use only ScalaJS 
   * [ ] TypeLevel
     * [ ] https://github.com/buntec/ff4s (27) has todomvc
     * [ ] https://github.com/armanbilge/calico (81) has todomvc
     * [ ] https://github.com/outwatch/outwatch (451)
     * [ ] https://github.com/armanbilge/fs2-dom (28)
   * [ ] https://github.com/PurpleKingdomGames/tyrian Elm-like
-  * [ ] https://github.com/UdashFramework/udash-core - beautiful  Web Applications
 * [ ] Add Cli interface 
   * [ ] https://github.com/bkirwi/decline
 * [ ] Use https://github.com/j-mie6/parsley
