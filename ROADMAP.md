@@ -1,4 +1,5 @@
 ## Steps
+* [ ] start demo and docs in other branch
 * [ ] Use Jekyll
 * [ ] Add web, find Web framework
   * [x] Don't use frameworks! use only ScalaJS 
