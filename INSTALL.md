@@ -26,4 +26,7 @@ sbt coreNative/test
 sbt clean compile Test/compile &&
 sbt coreJS/test
 ```
-
+### Jekyll
+```bash
+bundle exec jekyll serve
+```
