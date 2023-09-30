@@ -28,5 +28,6 @@ sbt coreJS/test
 ```
 ### Jekyll
 ```bash
+cd docs
 bundle exec jekyll serve
 ```
