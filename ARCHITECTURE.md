@@ -28,10 +28,10 @@ Tools and libraries:
   * Friendly:
     * First:
       * [ ] https://github.com/http4s/http4s
+      * [ ] https://github.com/tpolecat/doobie - only for JVM
       * [ ] https://github.com/optics-dev/Monocle - Lens for Scala
       * [ ] https://github.com/fthomas/refined
       * [ ] https://github.com/milessabin/shapeless
-      * [ ] https://github.com/tpolecat/doobie - only for JVM
     * Second:
       * [ ] https://github.com/erikerlandson/coulomb
       * [ ] https://github.com/bkirwi/decline
