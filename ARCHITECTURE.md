@@ -69,4 +69,11 @@ Tools and libraries:
     * [ ] Golden Testing?
     * [ ] https://flink.apache.org/
 
-
+## Which tests?
+ * [ ] weaver-test from typelevel
+ * [ ] munit from scalameta
+ * [ ] izumi from 7mind
+ * [ ] minitest from monix
+ * [ ] utest from com-lihaoyi
+ * [ ] specs2 from etorreborre
+ * [ ] scalatest
