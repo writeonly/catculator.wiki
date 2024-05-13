@@ -55,6 +55,8 @@ Tools and libraries:
         * WordSpec for other tests
       * [ ] https://github.com/typelevel/cats-effect-testing
       * [ ] https://github.com/circe/circe
+    * Second:
+      * [ ] https://github.com/PurpleKingdomGames/tyrian 
   * Tool
     * [ ] ScalaStyle
     * [ ] WartreMover
