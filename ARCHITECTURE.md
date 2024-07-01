@@ -79,3 +79,9 @@ Tools and libraries:
  * [ ] utest from com-lihaoyi
  * [ ] specs2 from etorreborre
  * [ ] scalatest
+
+## If we need an ARCHITECTURE we shoud use
+* [ ] Ports and adapters
+* [ ] CQRS
+* [ ] ES
+
